@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://romantkachenko-dev.github.io/">
-    <img src="assets/profile-card-v2.png" width="100%" alt="Roman Tkachenko — High Energy Physics, Astrophysics, N-body calculations and scientific computing">
+    <img src="assets/profile-card-v3.png" width="100%" alt="Roman Tkachenko — High Energy Physics, Astrophysics, N-body calculations and scientific computing">
   </a>
 </div>
 
